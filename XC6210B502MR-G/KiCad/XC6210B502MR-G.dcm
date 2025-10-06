@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP XC6210B502MR-G
+D LDO Voltage Regulators 700mA High Speed LDO Regulator
+K
+F https://product.torexsemi.com/system/files/series/xc6210.pdf
+$ENDCMP
+#
+#End Doc Library

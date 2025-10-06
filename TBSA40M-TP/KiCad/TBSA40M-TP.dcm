@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TBSA40M-TP
+D 4 Amp BRIDGE RECTIFIERS, Package=TBSG, 1-Phase Bridge, IF=4A, VRWM=1000V, VF=1V, IR=5A
+K
+F https://www.mccsemi.com/pdf/products/TBSA40M(TBSG).pdf
+$ENDCMP
+#
+#End Doc Library

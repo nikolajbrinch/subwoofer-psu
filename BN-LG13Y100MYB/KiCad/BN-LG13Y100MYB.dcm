@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP BN-LG13Y100MYB
+D 13 dia Power NTC 10 Y kink bulk
+K
+F http://www.bourns.com/docs/Product-Datasheets/BN-LG13Y.pdf
+$ENDCMP
+#
+#End Doc Library

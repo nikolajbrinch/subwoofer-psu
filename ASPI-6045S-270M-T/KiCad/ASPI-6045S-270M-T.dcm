@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP ASPI-6045S-270M-T
+D Inductor Power Shielded Wirewound 27uH 20% 100KHz 1.65A 102mOhm DCR 2424 T/R
+K
+F https://abracon.com/Magnetics/power/ASPI-6045S.pdf
+$ENDCMP
+#
+#End Doc Library

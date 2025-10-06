@@ -1,0 +1,110 @@
+# -----------------------------------------------------
+# KiCad project .gitignore (v2025)
+# -----------------------------------------------------
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# KiCad autosaves, backups, recovery
+*.bak
+*.bck
+*~
+*.tmp
+_autosave-*
+*-bak.kicad_pcb
+*-bak.kicad_sch
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*-save.pro
+*-save.sch
+
+# KiCad 6/7/8 user settings and cache
+*.kicad_dru
+*.kicad_wks
+*.kicad_3dshapes-backup
+fp-info-cache
+sym-lib-table-backup
+fp-lib-table-backup
+sym-lib-table-bak
+fp-lib-table-bak
+sym-lib-table.json
+fp-lib-table.json
+eeschema.json
+pcbnew.json
+
+# KiCad-generated manufacturing outputs
+*.net
+*.xml
+*.csv
+*.bom
+*.pos
+*.rpt
+*.zip
+*.stl
+*.step
+*.iges
+*.3mf
+*.gbr
+*.drl
+*.map
+*.gtp
+*.gts
+*.gto
+*.gtl
+*.gbl
+*.gbo
+*.gbs
+*.gm1
+*.gko
+*.gbrjob
+*.svg
+*.pdf
+*.specctra
+*.dsn
+*.ses
+*.wrl
+
+# Simulation files
+*.cir
+*.spice
+*.raw
+*.log
+
+# Autorouter & 3D export junk
+*.dsn
+*.ses
+*.3dshapes-backup
+
+# Cache and intermediate libraries
+*.cache
+*-cache.lib
+*-rescue.lib
+*-rescue.dcm
+sym-lib-table_bak
+fp-lib-table_bak
+
+# External plugin and build directories
+__pycache__/
+build/
+out/
+dist/
+
+# KiCad backup of symbol/footprint libraries
+*-rescue.kicad_sch
+*-rescue.kicad_sym
+
+# KiCad lock files
+*.lck
+
+# -----------------------------------------------------
+# Keep these tracked (essential project files)
+#   *.kicad_pro
+#   *.kicad_sch
+#   *.kicad_pcb
+#   *.kicad_sym
+#   *.pretty/         (footprints)
+#   3dmodels/         (if you store 3D locally)
+#   .kicad_pro file   (project settings)
+# -----------------------------------------------------

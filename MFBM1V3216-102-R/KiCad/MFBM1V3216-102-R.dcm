@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MFBM1V3216-102-R
+D 1 kOhms @ 100 MHz 1 Power Line Ferrite Bead 1206 (3216 Metric) 2A 120mOhm
+K
+F https://www.eaton.com/content/dam/eaton/products/electronic-components/resources/data-sheet/eaton-mfbm1v3216-high-current-multilayer-ferrite-chip-bead-data-sheet.pdf
+$ENDCMP
+#
+#End Doc Library

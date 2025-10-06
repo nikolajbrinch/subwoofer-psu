@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NRS5024T330MMGJ
+D Inductor Power Shielded Wirewound 33uH 20% 100KHz Ferrite 0.63A 0.444Ohm DCR T/R
+K
+F https://www.digikey.com/en/products/detail/taiyo-yuden/NRS5024T330MMGJ/4970842?msockid=3bdc366bbe0663d83c1223c0bf3662a6
+$ENDCMP
+#
+#End Doc Library

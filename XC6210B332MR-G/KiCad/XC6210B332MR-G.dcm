@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP XC6210B332MR-G
+D LDO Voltage Regulators 700mA High Speed Votage Regulator
+K
+F https://www.torexsemi.com/file/xc6210/XC6210.pdf
+$ENDCMP
+#
+#End Doc Library
