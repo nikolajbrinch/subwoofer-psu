@@ -108,3 +108,6 @@ dist/
 #   3dmodels/         (if you store 3D locally)
 #   .kicad_pro file   (project settings)
 # -----------------------------------------------------
+
+/production/
+/fabrication-toolkit-options.json
